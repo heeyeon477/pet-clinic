@@ -31,6 +31,10 @@ public class Pet {
 	private String microchip;
 	private String paymentmethod;
 	private String reason;
+	public String getSlotid() {   // add
+		// TODO Auto-generated method stub
+		return null;
+	}
 	
 	
 }
